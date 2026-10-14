@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mix My Flow Studio · Grabación y mezcla en Morelia</title>
+<meta name="description" content="Grabación, mezcla, master, video y podcast en Morelia, Michoacán. Precios, agenda y WhatsApp.">
+<meta property="og:title" content="Mix My Flow Studio · Morelia">
+<meta property="og:description" content="Trabajemos tu música. Grabación, mezcla, master, video y podcast en Morelia.">
+<meta property="og:image" content="https://mixmyflow.github.io/mixmyflow/mmf-principal.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" type="image/png" href="../icono-app-512.png">
+<link rel="apple-touch-icon" href="../icono-app-512.png">
+
+<!-- Google Analytics (misma propiedad que el hub de TDO) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G2PDWEZSJD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-G2PDWEZSJD');
+</script>
+
+<!-- Meta Pixel (mismo píxel que el hub de TDO) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '708274548495142');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=708274548495142&ev=PageView&noscript=1"></noscript>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#0A0A0B; --ink:#F2F0EC; --muted:#9A968F; --line:#2A2A2D; --orange:#F08A3C; --wa:#25D366;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--ink)}
+  body{
+    font-family:'Barlow Condensed',system-ui,sans-serif;
+    min-height:100svh;display:flex;justify-content:center;
+    padding:40px 20px 32px;
+    -webkit-font-smoothing:antialiased;
+  }
+  main{width:100%;max-width:420px;display:flex;flex-direction:column;align-items:center}
+
+  .logo{width:240px;max-width:72%;height:auto;display:block}
+  .sub{
+    color:var(--muted);font-size:18px;letter-spacing:.06em;text-transform:uppercase;
+    margin-top:14px;text-align:center;
+  }
+
+  .botones{width:100%;display:flex;flex-direction:column;gap:14px;margin-top:32px}
+  .btn{
+    display:block;width:100%;text-decoration:none;border-radius:14px;
+    text-align:center;transition:transform .12s ease, background .12s ease, border-color .12s ease;
+  }
+  .btn:active{transform:scale(.98)}
+
+  .btn-estudio{
+    background:var(--orange);color:#140A02;padding:22px 20px 18px;
+    box-shadow:0 10px 30px -12px rgba(240,138,60,.55);
+  }
+  .btn-estudio:hover{background:#F59A50}
+  .btn-estudio .titulo{
+    font-family:'Oswald',sans-serif;font-weight:700;font-size:26px;
+    text-transform:uppercase;letter-spacing:.03em;display:block;line-height:1.1;
+  }
+  .btn-estudio .detalle{
+    display:block;font-size:17px;font-weight:600;margin-top:6px;opacity:.82;letter-spacing:.02em;
+  }
+  .btn-estudio .agenda{
+    display:inline-block;margin-top:14px;padding:6px 14px;border-radius:999px;
+    background:#140A02;color:var(--orange);
+    font-family:'Oswald',sans-serif;font-weight:600;font-size:17px;letter-spacing:.04em;
+  }
+
+  .btn-wa{
+    border:2px solid var(--line);color:var(--ink);padding:16px 20px;
+    display:flex;align-items:center;justify-content:center;gap:12px;
+  }
+  .btn-wa:hover{border-color:var(--muted)}
+  .btn-wa svg{width:22px;height:22px;fill:var(--wa);flex:none}
+  .btn-wa span{
+    font-family:'Oswald',sans-serif;font-weight:500;font-size:20px;
+    text-transform:uppercase;letter-spacing:.05em;
+  }
+
+  /* Quién te atiende */
+  .productor{
+    width:100%;margin-top:30px;border-radius:14px;
+    background:#121214;border:1px solid var(--line);text-align:left;overflow:hidden;
+  }
+  .productor .quien{display:flex;align-items:center;gap:16px;padding:16px}
+  .productor img{
+    width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none;
+    border:2px solid var(--orange);padding:3px;background:var(--bg);
+  }
+  .productor .eti{
+    display:block;color:var(--muted);font-size:13px;font-weight:600;
+    letter-spacing:.16em;text-transform:uppercase;
+  }
+  .productor .artista{
+    display:block;font-family:'Oswald',sans-serif;font-weight:700;font-size:30px;
+    letter-spacing:.08em;line-height:1;margin-top:4px;
+  }
+  .productor .real{
+    display:block;font-size:18px;font-weight:600;letter-spacing:.02em;line-height:1.2;margin-top:6px;
+  }
+  .productor .rol{display:block;color:var(--muted);font-size:16px;line-height:1.2;margin-top:1px}
+  .productor .tdo{
+    display:flex;align-items:center;gap:12px;padding:13px 16px;
+    border-top:1px solid var(--line);color:var(--ink);text-decoration:none;
+    transition:background .12s ease;
+  }
+  .productor .tdo:hover{background:#18181B}
+  .productor .tdo svg{width:22px;height:22px;fill:#1ED760;flex:none}
+  .productor .tdo .txt{font-size:17px;line-height:1.25;color:var(--muted)}
+  .productor .tdo strong{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
+  .productor .tdo b{display:block;color:var(--orange);font-weight:600;margin-top:4px}
+
+  .redes{display:flex;gap:26px;margin-top:40px}
+  .redes a{display:block;padding:6px;line-height:0}
+  .redes svg{width:24px;height:24px;fill:var(--muted);transition:fill .12s ease}
+  .redes a:hover svg{fill:var(--ink)}
+
+  footer{margin-top:28px;color:#55524D;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo-mmf.webp" alt="Mix My Flow" width="560" height="291"
+       onerror="this.onerror=null;this.src='../mmf-principal.png'">
+  <p class="sub">Estudio de grabación y mezcla</p>
+
+  <nav class="botones">
+    <a class="btn btn-estudio" href="https://mixmyflow.github.io/mixmyflow/" data-boton="estudio">
+      <span class="titulo">Trabajemos tu música</span>
+      <span class="detalle">Grabación&nbsp;· Mezcla&nbsp;· Master&nbsp;· Video&nbsp;· Podcast</span>
+      <span class="agenda">Precios y Agenda →</span>
+    </a>
+
+    <a class="btn btn-wa" id="wa" href="https://wa.me/523318640661" data-boton="whatsapp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+      <span>Escríbeme por WhatsApp</span>
+    </a>
+  </nav>
+
+  <section class="productor" aria-label="Quién te atiende">
+    <div class="quien">
+      <img src="../links/retrato-tdo.webp" alt="TDO, Tadeo Ríos" width="72" height="72"
+           onerror="this.onerror=null;this.src='../links/retrato-tdo.jpg'">
+      <div>
+        <span class="eti">Te atiende</span>
+        <span class="artista">TDO</span>
+        <span class="real">Tadeo Ríos</span>
+        <span class="rol">Ingeniero de audio y productor musical</span>
+      </div>
+    </div>
+    <a class="tdo" href="https://open.spotify.com/artist/2gyGdQz3yK9ruECO7A2qQk" data-boton="spotify">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.020 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+      <span class="txt"><strong>¿Quieres oír cómo trabajo?</strong>Mi música la hago yo de principio a fin: producción, grabación, mezcla y master.<b>Escúchala en Spotify →</b></span>
+    </a>
+  </section>
+
+  <div class="redes">
+    <a href="https://www.instagram.com/mixmyflow/" aria-label="Instagram de Mix My Flow" data-boton="instagram">
+      <svg viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+    </a>
+    <a href="https://www.tiktok.com/@mixmyflow" aria-label="TikTok de Mix My Flow" data-boton="tiktok">
+      <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.890-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.360.01-4.03-.01-8.05.02-12.07z"/></svg>
+    </a>
+    <a href="https://www.facebook.com/share/1FhGmTyjBP/" aria-label="Facebook de Mix My Flow" data-boton="facebook">
+      <svg viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
+    </a>
+  </div>
+
+  <footer>Morelia, Michoacán</footer>
+</main>
+
+<script>
+  // Mensaje de WhatsApp ya escrito. Si la visita trae ?utm_source=instagram|tiktok|facebook,
+  // el mensaje dice de qué red viene, para que sepas cuál te está trayendo clientes.
+  (function(){
+    var redes = {instagram:'Instagram', tiktok:'TikTok', facebook:'Facebook'};
+    var origen = '';
+    try { origen = (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase(); } catch(_){}
+    var texto = 'Hola Tadeo, quiero información del estudio.';
+    if (redes[origen]) texto += ' Te encontré en ' + redes[origen] + '.';
+    document.getElementById('wa').href = 'https://wa.me/523318640661?text=' + encodeURIComponent(texto);
+  })();
+
+  // Registra cada clic en Google Analytics y en el píxel de Meta antes de salir.
+  // GA: evento "clic_boton" con el botón y hub="estudio" (para separarlo del hub de TDO).
+  // Meta: "Contact" (evento estándar) en WhatsApp; "ClicEstudio", "ClicSpotify" o "ClicRedes" en los demás.
+  var eventosMeta = {estudio:'ClicEstudio', spotify:'ClicSpotify'};
+  document.querySelectorAll('a[data-boton]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+      var boton = a.getAttribute('data-boton');
+      var destino = a.href;
+      e.preventDefault();
+      var fuera = false;
+      function ir(){ if(!fuera){ fuera = true; window.location.href = destino; } }
+      try { gtag('event', 'clic_boton', {boton: boton, hub: 'estudio', transport_type: 'beacon', event_callback: ir}); } catch(_){}
+      try {
+        if (boton === 'whatsapp') fbq('track', 'Contact', {hub: 'estudio'});
+        else fbq('trackCustom', eventosMeta[boton] || 'ClicRedes', {boton: boton, hub: 'estudio'});
+      } catch(_){}
+      setTimeout(ir, 300);
+    });
+  });
+</script>
+</body>
+</html>
